@@ -1,0 +1,15 @@
+name = "binaryupperbound"
+version = "1.0.0"
+defaultTargets = ["BinaryUpperBound", "Sharpness"]
+
+[[require]]
+name = "ksformal"
+git = "https://github.com/NeillClift/knuth-stolarsky.git"
+rev = "6105e61bb209d718387195177f11185db9c9fabc"
+
+[[lean_lib]]
+name = "BinaryUpperBound"
+roots = ["Base", "Pattern", "Delete", "Normalize", "Major", "Budget", "Compare", "Block", "Path", "Small", "Numeric", "Witness", "Finish", "BinaryUpperBound"]
+
+[[lean_lib]]
+name = "Sharpness"
